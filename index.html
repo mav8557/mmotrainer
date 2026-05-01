@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MMO Trainer</title>
+    <link rel="stylesheet" href="/mmotrainer/style-3c4123c3bc487e58.css" integrity="sha384-3gDkQ24d0dDLN8oJ9zBAL3ydIXgIvPsptBMYc40zOv9O8TXUF5qb4Cu06EpQM3vT"/>
+    
+<script type="module">
+import init, * as bindings from '/mmotrainer/mmotrainer-bd8ef5f56a7f4000.js';
+const wasm = await init({ module_or_path: '/mmotrainer/mmotrainer-bd8ef5f56a7f4000_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="/mmotrainer/mmotrainer-bd8ef5f56a7f4000.js" crossorigin="anonymous" integrity="sha384-h+Wbe6dJf1CYAUXLWcrJJAdSYTeqbqDp3QK4G3VVhpAFFghRvJikQbf6TV+Ryq2o"><link rel="preload" href="/mmotrainer/mmotrainer-bd8ef5f56a7f4000_bg.wasm" crossorigin="anonymous" integrity="sha384-LNEhAgTw1+wRrUVFRk6BuK1sdh8PBDXw+bvbIIf4gw6OCjVg2KbPmnJFI3jKXJWG" as="fetch" type="application/wasm"></head>
+<body></body>
+</html>
